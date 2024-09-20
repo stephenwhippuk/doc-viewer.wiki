@@ -8,6 +8,8 @@ This is a learning exercise for developing both CSS skills and knowledge of stan
 A Resource Viewer with a tree view for browsing topics and resources with custom viewers for different types of resource and options for interacting with them. these types should include
 HTML, Images, Videos and optionally Markdown and PDF files (3rd party resources are permissible for displaying these additional types).  
 
+It should also function on mobile devices and the solution should be responsive to small screen sizes, both in CSS and in how the components of the page are created and interacted with.
+
 ## Technical Guidance
 - it should be written with reuse in mind
 - it should be written in a way that promotes the correct separation of logical concerns(HTML for logical semantics, CSS for visuals and JS for anything else)
